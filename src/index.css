@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+@import "./styles/design-tokens.css";
+@import "./styles/editorial.css";
+
+/* =================================
+   WARUNG HIMATIKA — Global Styles
+   Identitas visual: Ascensia
+================================= */
+
+:root {
+  color: var(--color-text-primary);
+  background: var(--color-bg-base);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+#root { min-height: 100vh; width: 100%; }
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply text-[10px] font-semibold uppercase tracking-[.18em];
+  }
+  .display-title {
+    @apply font-display font-semibold tracking-tight;
+  }
+  .field {
+    @apply w-full rounded-xl border border-brand-line bg-white px-4 py-3 text-sm text-brand-ink outline-none transition placeholder:text-brand-muted/60 focus:border-brand-red;
+  }
+  .soft-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #D9CBB9 transparent;
+  }
+}

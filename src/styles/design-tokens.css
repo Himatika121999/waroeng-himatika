@@ -1,0 +1,63 @@
+/* WARUNG HIMATIKA — DESIGN TOKENS
+   Single source of truth untuk visual editorial (lihat Redesign Brief).
+   Font (Cormorant Garamond & Poppins) dimuat lewat <link> di index.html. */
+
+:root {
+  /* 1. BRAND & ACCENT */
+  --color-primary: #8C0F15;
+  --color-primary-hover: #730B10;
+  --color-primary-deep: #4A070A;
+  --color-primary-soft: #FDF2F2;
+
+  /* 2. SURFACE & NEUTRAL */
+  --color-bg-base: #F9F5EE;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-muted: #F2ECE1;
+
+  /* 3. TEXT */
+  --color-text-primary: #1F1918;
+  --color-text-secondary: #5C534E;
+  --color-text-muted: #8E847E;
+  --color-text-inverse: #FFFFFF;
+
+  /* 4. BORDERS */
+  --color-border-subtle: #EAE2D6;
+  --color-border-strong: #D6CBB9;
+
+  /* 5. SEMANTIC */
+  --color-success-bg: #E8F7EE;
+  --color-success-text: #15803D;
+  --color-warning-bg: #FEF6E6;
+  --color-warning-text: #B45309;
+
+  /* 6. TYPOGRAPHY */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Poppins', -apple-system, sans-serif;
+  --tracking-display: -0.05em;
+  --tracking-tight-brand: -0.09em;
+  --tracking-wide-label: 0.12em;
+
+  /* 7. SHAPE, ELEVATION & SPACING */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-full: 9999px;
+  --shadow-card: 0 4px 20px -2px rgba(31, 25, 24, 0.05);
+  --shadow-card-hover: 0 12px 28px -4px rgba(140, 15, 21, 0.12);
+
+  /* 8. EDITORIAL LAYOUT */
+  --container-width: 1240px;
+  --page-gutter: 36px;
+  --section-space: 104px;
+  --header-height: 82px;
+  --border-rule: 1px solid var(--color-border-subtle);
+  --transition-standard: 180ms ease;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --page-gutter: 20px;
+    --section-space: 68px;
+    --header-height: 70px;
+  }
+}
